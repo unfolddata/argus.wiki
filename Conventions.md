@@ -15,7 +15,7 @@
 └── sites.csv
 ```
 
-#### `data/`
+#### Directory `data/`
 
 Monthly archives for each site and "data_source", allowing to provide timeseries data either in individual files (one file for each data timeseries, necessary for differing timesteps) or in joint files (for equal timesteps).
 
@@ -24,7 +24,7 @@ Filenames encode:
 - `site_id`: the unique site identifier
 - `data_source`: the data source reference stored in the sites definition file
 
-#### `images/`
+#### Directory `images/`
 
 Images for each station, image source and image product. Based on file naming conventions from https://github.com/Coastal-Imaging-Research-Network/Forum-Wiki/wiki/Directory-Naming-Conventions (omitting redundant "longHumanTimeDate" and directory structure)
 
