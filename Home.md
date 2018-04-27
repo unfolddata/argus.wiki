@@ -1,2 +1,2 @@
-- [Directory and filename conventions](Conventions)
+- [Directory and filename conventions](Filename-and-directory-conventions)
 - [CSV file conventions](CSV-conventions)
