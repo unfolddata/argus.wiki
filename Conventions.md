@@ -2,11 +2,13 @@
 
 ## Directory structure
 
+Directory structure and file name conventions
+
 ```
 /
 ├── data/ 
-│   ├── [yyyymm].[site_id].[data_source].csv
-│   ├── [epoch].[site_id].[data_source].csv
+│   ├── [yyyymm].[site_id].[data_source].csv    (either)
+│   ├── [epoch].[site_id].[data_source].csv     (or)
 │   └── ...
 ├── images/
 │   ├── [epoch].[station_id].[image_source].[image_product].jpg
@@ -20,7 +22,7 @@
 Monthly archives for each site and "data_source", allowing to provide timeseries data either in individual files (one file for each data timeseries, necessary for differing timesteps) or in joint files (for equal timesteps).
 
 Filenames encode:
-- `month`: expressed in year/month (yyyymm) or epoch time (the number of seconds since January 1, 1970 (GMT))
+- `month`: expressed either in year/month (yyyymm) or epoch time (the number of seconds since January 1, 1970 (GMT))
 - `site_id`: the unique site identifier
 - `data_source`: the data source reference stored in the sites definition file
 
