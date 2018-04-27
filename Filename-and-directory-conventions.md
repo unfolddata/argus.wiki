@@ -1,5 +1,3 @@
-# File and directory conventions
-
 ## Directory structure
 
 Directory structure and file name conventions (see also for an example set up: https://drive.google.com/drive/folders/14az3n_PPiwqURd3mvZem7GulDpO7E-7i?usp=sharing)
