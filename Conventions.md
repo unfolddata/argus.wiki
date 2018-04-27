@@ -60,7 +60,7 @@ A list of all sites, containing all site-specific information
 | mhhw | number | Mean High High Water level at site (m) ||
 | mlw | number | Mean Low Water Level at site (m) ||
 | mllw | number | Mean Low Low Water Level at site (m) ||
-| orient | number | Beach orientation (used as reference for wave direction timeseries) |
+| orient | number | Beach orientation (used as reference for wave direction timeseries) ||
 | hs | string | Significant wave height data source, referencing data source where wave height data timeseries is stored, leave blank when not available for site ||
 | tp | string | Peak wave period data source, referencing data source where wave period data timeseries is stored, leave blank when not available for site ||
 | dp | string | Peak wave direction data source, referencing data source where wave direction data timeseries is stored, leave blank when not available for site ||
@@ -83,7 +83,7 @@ A list of all stations, containing all station-specific information
 | lon | number | Station location: longitude (optional: if different from site lat) ||
 | start | date | Date of first available images, epoch date | * |
 | end | date | Date of last available images | * |
-| orient | number | Beach orientation (optional: if different from site orientation) |
+| orient | number | Beach orientation (optional: if different from site orientation) ||
 | cameras | number | Number of cameras available at station | * |
 | rm | boolean | Rectified-merged source available? ||
 | snapshot | boolean | 'Snapshot' product available? ||
