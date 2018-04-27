@@ -23,9 +23,7 @@ Monthly archives for each site and "data_source", allowing to provide timeseries
 
 ##### Filename convention: 
 
-Either `[yyyymm].[site_id].[data_source].csv` or `[epoch].[site_id].[data_source].csv`
-
-where:
+Either `[yyyymm].[site_id].[data_source].csv` or `[epoch].[site_id].[data_source].csv` where:
 - `month`: expressed either in year/month (yyyymm) or epoch time (the number of seconds since January 1, 1970 (GMT))
 - `site_id`: the unique site identifier
 - `data_source`: the data source reference stored in the sites definition file
@@ -36,9 +34,7 @@ Images for each station, image source and image product. Based on file naming co
 
 ##### Filename convention
 
-`[epoch].[station_id].[image_source].[image_product].jpg`
-
-where:
+`[epoch].[station_id].[image_source].[image_product].jpg` where:
 - `epoch`: the image timestamp in epoch time (the number of seconds since January 1, 1970 (GMT))
 - `station_id`: the unique station identifier
 - `image_source`: cameras (`c[no]`, e.g.: `c1`, `c2`, ...) or rectified-merged (`rm`)
