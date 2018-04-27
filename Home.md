@@ -1,1 +1,1 @@
-Welcome to the argus wiki!
+[File and directory conventions](conventions.md)
