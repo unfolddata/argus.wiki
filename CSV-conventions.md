@@ -1,6 +1,6 @@
 #### Sites definition file
 
-A list of all sites, containing all site-specific information
+CSV file with a list of all sites, containing all site-specific information
 
 | Column | Type | Definition | Required? |
 |--|--|--|--|
@@ -28,7 +28,7 @@ A list of all sites, containing all site-specific information
 
 #### Stations definition file
 
-A list of all stations, containing all station-specific information
+CSV file with a list of all stations, containing all station-specific information
 
 | Column | Type | Definition | Required? |
 |--|--|--|--|
@@ -50,7 +50,7 @@ A list of all stations, containing all station-specific information
 
 #### Data files
 
-Data files can contain timeseries for one or more data sets with equal timesteps.
+CSV file for met data that can contain timeseries for one or more data sets with equal timesteps.
 
 In addition to time column can contain one or more of the following data columns: 
 
@@ -68,11 +68,11 @@ In addition to time column can contain one or more of the following data columns
 
 #### Image files
 
-Image index files contain timeseries for all available images (for each product)
+CSV file as image index for timeseries for all available images (for each product)
 
 | Column | Type | Definition | Required? |
 |--|--|--|--|
-| time | number | Epoch time of data point (the number of seconds since January 1, 1970 (GMT)) | * |
+| time | number | Epoch time of available image file (the number of seconds since January 1, 1970 (GMT)) | * |
 | snapshot | boolean | 'Snapshot' product available? ||
 | timex | boolean | 'Timex' product available? ||
 | bright | boolean | 'Bright' product available? ||
