@@ -9,7 +9,7 @@ Directory structure and file name conventions (see also for an example set up: h
 │   ├── [yyyymm].[station_id].[images].csv    (either)
 │   └── ...
 ├── images/
-│   ├── [epoch].[yyyymmddHHMMSS].[station_id].[image_source].[image_product].jpg
+│   ├── [epoch].[station_id].[image_source].[image_product].jpg
 │   └── ...
 ├── stations.csv
 └── sites.csv
