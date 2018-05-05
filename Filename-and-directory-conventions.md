@@ -6,12 +6,10 @@ Directory structure and file name conventions (see also for an example set up: h
 /
 ├── data/ 
 │   ├── [yyyymm].[site_id].[data_source].csv    (either)
-│   ├── [epoch].[site_id].[data_source].csv     (or)
 │   ├── [yyyymm].[station_id].[images].csv    (either)
-│   ├── [epoch].[station_id].[images].csv     (or)
 │   └── ...
 ├── images/
-│   ├── [epoch].[station_id].[image_source].[image_product].jpg
+│   ├── [epoch].[yyyymmddHHMMSS].[station_id].[image_source].[image_product].jpg
 │   └── ...
 ├── stations.csv
 └── sites.csv
@@ -24,15 +22,15 @@ Directory structure and file name conventions (see also for an example set up: h
 
 ##### Met data filename convention: 
 
-Either `[yyyymm].[site_id].[data_source].csv` or `[epoch].[site_id].[data_source].csv` where:
-- `month`: expressed either in year/month (yyyymm) or epoch time (the number of seconds since January 1, 1970 (GMT))
+Either `[yyyymm].[site_id].[data_source].csv` where:
+- `month`: expressed either in year/month (yyyymm)
 - `site_id`: the unique site identifier
 - `data_source`: the data source reference stored in the sites definition file
 
 ##### Image index filename convention: 
 
-Either `[yyyymm].[station_id].images.csv` or `[epoch].[station_id].images.csv` where:
-- `month`: expressed either in year/month (yyyymm) or epoch time (the number of seconds since January 1, 1970 (GMT))
+Either `[yyyymm].[station_id].images.csv` where:
+- `month`: expressed either in year/month (yyyymm)
 - `station_id`: the unique station identifier
 
 #### Directory `images/`
