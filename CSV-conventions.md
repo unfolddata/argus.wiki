@@ -8,7 +8,6 @@ CSV file with a list of all sites, containing all site-specific information
 | name | string | Public site name (as displayed on website) | * |
 | lat | number | Site location: latitude | * |
 | lon | number | Site location: longitude | * |
-| timezone | string | site timezone | * |
 | TZName | string | site timezone | * |
 | TZOffset | number | difference from GMT in minutes | * |
 | start | date or number | earliest monthly archive with available data, either year-month (`yyyymm`) or epoch date | * |
