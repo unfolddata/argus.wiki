@@ -40,7 +40,8 @@ CSV file with a list of all stations, containing all station-specific informatio
 | lat | number | Station location: latitude (optional: if different from site lat) ||
 | lon | number | Station location: longitude (optional: if different from site lat) ||
 | timeIN | number | Date of first available images, epoch date | * |
-| timeOUT | number | Date of last available images | * |
+| timeUPDATED | number | Date of last available images | * |
+| timeOUT | number | Date of station retirement | |
 | orient | number | Beach orientation (deg, optional: if different from site orientation) ||
 | cameras | number | Number of cameras available at station | * |
 | rm | boolean | Rectified-merged source available? ||
