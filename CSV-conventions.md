@@ -49,6 +49,7 @@ CSV file with a list of all stations, containing all station-specific informatio
 | bright | boolean | 'Bright' product available? ||
 | dark | boolean | 'Dark' product available? ||
 | rundark | boolean | 'Rundark' product available? ||
+| var | boolean | 'Standard deviation' product available? ||
 
 #### Data files
 
@@ -80,3 +81,4 @@ CSV file as image index for timeseries for all available images (for each produc
 | bright | boolean | 'Bright' product available? ||
 | dark | boolean | 'Dark' product available? ||
 | rundark | boolean | 'Rundark' product available? ||
+| var | boolean | 'Standard deviation' product available? ||
