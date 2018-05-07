@@ -10,7 +10,7 @@ CSV file with a list of all sites, containing all site-specific information
 | lon | number | Site location: longitude | * |
 | TZName | string | site timezone | * |
 | TZOffset | number | difference from GMT in minutes | * |
-| start | date or number | earliest monthly archive with available data, either year-month (`yyyymm`) or epoch date | * |
+| start | date or number | earliest monthly archive with available data, year-month (`yyyymm`) | * |
 | end | date or number | latest monthly archive where data is available, leave blank when ongoing ||
 | msl | number | Mean Sea Level at site (m) (used as reference for waterlevel timeseries) ||
 | mhw | number | Mean High Water level at site (m) ||
@@ -39,8 +39,8 @@ CSV file with a list of all stations, containing all station-specific informatio
 | siteID | string or number | Reference to unique site id | * |
 | lat | number | Station location: latitude (optional: if different from site lat) ||
 | lon | number | Station location: longitude (optional: if different from site lat) ||
-| timeIN | date or number | Date of first available images, epoch date | * |
-| timeOUT | date or number | Date of last available images | * |
+| timeIN | number | Date of first available images, epoch date | * |
+| timeOUT | number | Date of last available images | * |
 | orient | number | Beach orientation (deg, optional: if different from site orientation) ||
 | cameras | number | Number of cameras available at station | * |
 | rm | boolean | Rectified-merged source available? ||
