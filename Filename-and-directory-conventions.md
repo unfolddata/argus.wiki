@@ -5,8 +5,8 @@ Directory structure and file name conventions (see also for an example set up: h
 ```
 /
 ├── data/ 
-│   ├── [yyyymm].[site_id].[data_source].csv    (either)
-│   ├── [yyyymm].[station_id].[images].csv    (either)
+│   ├── [yyyymm].[site_id].[data_source].csv
+│   ├── [yyyymm].[station_id].[images].csv
 │   └── ...
 ├── images/
 │   ├── [epoch].[station_id].[image_source].[image_product].jpg
