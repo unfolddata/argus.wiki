@@ -26,6 +26,7 @@ CSV file with a list of all sites, containing all site-specific information
 | sxy | string | Longshore wave radiation stress data source, referencing data source where wave radiation stress data timeseries is stored, leave blank when not available for site ||
 | ws | string | Wind speed data source, referencing data source where wind speed data timeseries is stored, leave blank when not available for site ||
 | wd | string | Wind direction data source, referencing data source where wind direction data timeseries is stored, leave blank when not available for site ||
+| wlev | string | Water level data source, referencing data source where water level data timeseries is stored, leave blank when not available for site ||
 
 #### Stations definition file
 
@@ -68,6 +69,7 @@ In addition to time column can contain one or more of the following data columns
 | sxy | number | Longshore wave radiation stress (N/m) ||
 | ws | number | Wind speed (m/s) ||
 | wd | number | Wind direction (deg) ||
+| wlev | number | Water level (m) ||
 
 #### Image files
 
